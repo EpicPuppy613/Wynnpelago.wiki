@@ -61,4 +61,4 @@ The contents of this step heavily depend on what kind of player you are:
 
 ## 5. Further Reading
 
-An important overview of some additional Wynnpelago features can be found here: 
+An important overview of some additional Wynnpelago features can be found [here](https://github.com/EpicPuppy613/Wynnpelago/wiki/Additional-Features).
