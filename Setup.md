@@ -51,6 +51,8 @@ The contents of this step heavily depend on what kind of player you are:
 * You are new to Archipelago and **someone else** is hosting
 * You already know what you're doing with Archipelago
 
+[WIP]
+
 ## 4. Connecting to Archipelago
 
 1. Log in to Wynncraft
