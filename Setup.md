@@ -114,4 +114,4 @@ The APWorld can be found at https://github.com/EpicPuppy613/Wynncraft-APWorld/re
 
 ## 5. Further Reading
 
-An important overview of some additional Wynnpelago features can be found [here](https://github.com/EpicPuppy613/Wynnpelago/wiki/Additional-Features).
+An important overview of some additional Wynnpelago features can be found [here](https://github.com/EpicPuppy613/Wynnpelago/wiki/User-Features).
