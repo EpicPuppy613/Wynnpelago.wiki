@@ -2,7 +2,7 @@
 
 ## Logical Level
 
-The "in logic level" is a mechanism 
+The "in logic level" is a mechanism to encourage the Archipelago generator to prevent you from having to grind large amounts of levels in sub-optimal locations. The logical level prevents locations that are above the in logic level from being considered in logic until certain conditions are met. These conditions are mostly configurable with the options chosen during .yaml generation.
 
 ## Additional Tools & Features
 
