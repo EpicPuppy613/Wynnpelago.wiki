@@ -45,21 +45,72 @@ The NPC to create a guild can be found to the right of the main street in Ragni 
 
 ## 3. Archipelago Setup
 
-The contents of this step heavily depend on what kind of player you are:
+The contents of this step depend on what kind of player you are:
 
-* You are new to Archipelago and want to play **solo**
-* You are new to Archipelago and **someone else** is hosting
-* You already know what you're doing with Archipelago
+* [You are new to Archipelago and playing **solo**](#solo-setup)
+* [You are new to Archipelago and **someone else** is hosting](#player-setup)
+* [You already know what you're doing with Archipelago](#experienced-setup)
 
-[WIP]
+In any case, a more detailed setup guide for Archipelago itself can be found on the [Archipelago setup guide](https://archipelago.gg/tutorial/Archipelago/setup_en).
+
+Hosting a game is outside of the scope of this guide. More info can be found in the general Archipelago setup guide linked above.
+
+### Solo Setup
+
+Running a solo Archipelago consists of two main steps: generating a .yaml, and then uploading it to archipelago.gg.
+
+1. Install the [Archipelago software](https://archipelago.gg/tutorial/Archipelago/setup_en#installing-the-archipelago-software) if it is not already
+2. Import the [Wynncraft APWorld](https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/latest)
+    1. Download `wynncraft.apworld` from the link above
+    2. Open Archipelago Launcher
+    3. Install APWorld using the .apworld file you downloaded earlier
+3. Create a .yaml using the options creator
+    1. Open Archipelago Launcher
+    2. Open Options Creator from the launcher
+    3. Choose Wynncraft from the list of games on the left
+    4. Fill out desired options and generate the .yaml
+    5. Additional info about each option can be seen by hovering over them
+4. Generate the multiworld
+    1. Ensure that the Archipelago `Players` directory is empty except for your single .yaml
+    2. In the Archipelago Launcher, launch Generate
+5. Upload the multiworld
+    1. Go to https://archipelago.gg/uploads
+    2. Upload the .zip
+    3. Click on Create New Room
+    4. Save the room link, as rooms automatically shut down after 2 hours of inactivity (your progress will be saved)
+
+### Player Setup
+
+The host of the multiworld you are playing in will mostly likely ask for a .yaml file. To generate a .yaml file, follow these steps:
+
+1. Install the [Archipelago software](https://archipelago.gg/tutorial/Archipelago/setup_en#installing-the-archipelago-software) if it is not already
+2. Import the [Wynncraft APWorld](https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/latest)
+    1. Download `wynncraft.apworld` from the link above
+    2. Open Archipelago Launcher
+    3. Import APWorld using the .apworld file you downloaded earlier
+3. Create a .yaml using the options creator
+    1. Open Archipelago Launcher
+    2. Open Options Creator from the launcher
+    3. Choose Wynncraft from the list of games on the left
+    4. Fill out desired options and generate the .yaml
+    5. Additional info about each option can be seen by hovering over them
+
+Once the Archipelago starts, the host will probably send you a link to the Archipelago room, which then has the address to connect to on it.
+
+### Experienced Setup
+
+The APWorld can be found at https://github.com/EpicPuppy613/Wynncraft-APWorld/releases/latest. This assumes you know how to handle the rest.
 
 ## 4. Connecting to Archipelago
 
 1. Log in to Wynncraft
 2. Create a new character to play on
-  a. This is not technically required, but very highly recommended. If you are starting an Archipelago on an existing character, use `/wynnpelago resync` after connecting.
-  b. The recommended way to play is with an ironman character, however this is not required.
+    1. This is not technically required, but very highly recommended. If you are starting an Archipelago on an existing character, use `/wynnpelago resync` after connecting.
+    2. The recommended way to play is with an ironman character, however this is not required.
 3. Connect to the multiworld using `/archipelago connect`
+    1. For example, if the IP of the Archipelago server is `archipelago.gg:45678` and your slot name is called `epicpuppy`, run the command `/archipelago connect archipelago.gg 45678 epicpuppy`
+    2. If the server has no password (most likely the case), leave password blank
+4. The main tracker menu can be opened with "J" by default, more information is in the linked page below
 
 ## 5. Further Reading
 
